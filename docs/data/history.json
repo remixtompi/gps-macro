@@ -2041,6 +2041,19 @@
       },
       "growth": -0.06861622283745956,
       "stress": 0.3781160420419849
+    },
+    {
+      "date": "2026-11-28",
+      "phase_id": 3,
+      "phase_code": "CONTRACCION",
+      "probabilities": {
+        "1": 0.1252409420741469,
+        "2": 0.32080092377148095,
+        "3": 0.4091420269748365,
+        "4": 0.1448161071795358
+      },
+      "growth": -0.06018394391834088,
+      "stress": 0.3266729444455533
     }
   ],
   "leader_timeline": [
@@ -2985,6 +2998,12 @@
       "leader": "XLV",
       "leader_score": 93.67,
       "runner_up": "XLP"
+    },
+    {
+      "date": "2026-11-28",
+      "leader": "XLP",
+      "leader_score": 94.88,
+      "runner_up": "XLV"
     }
   ],
   "sentiment_timeline": [
@@ -3929,19 +3948,15 @@
       "sentiment": -0.613,
       "label": "Risk-Off",
       "divergence": "macro_better"
+    },
+    {
+      "date": "2026-11-28",
+      "sentiment": -0.581,
+      "label": "Risk-Off",
+      "divergence": "macro_better"
     }
   ],
   "events": [
-    {
-      "date": "2026-07-08",
-      "type": "divergence",
-      "message": "Divergencia macro/mercado detectada (market_better)"
-    },
-    {
-      "date": "2026-07-14",
-      "type": "divergence",
-      "message": "Divergencia macro/mercado detectada (market_better)"
-    },
     {
       "date": "2026-07-16",
       "type": "divergence",
@@ -4081,11 +4096,25 @@
       "date": "2026-11-27",
       "type": "divergence",
       "message": "Divergencia macro/mercado detectada (macro_better)"
+    },
+    {
+      "date": "2026-11-28",
+      "type": "leader_change",
+      "message": "Nuevo lider sectorial: XLV -> XLP"
+    },
+    {
+      "date": "2026-11-28",
+      "type": "divergence",
+      "message": "Divergencia macro/mercado detectada (macro_better)"
     }
   ],
   "_alerts": {
     "phase_change": null,
-    "leader_change": null,
+    "leader_change": {
+      "from": "XLV",
+      "to": "XLP",
+      "previous_date": "2026-11-27"
+    },
     "divergence": "macro_better"
   }
 }
