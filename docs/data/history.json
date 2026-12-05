@@ -2106,6 +2106,19 @@
       },
       "growth": -0.06558073004661018,
       "stress": 0.18589918268201358
+    },
+    {
+      "date": "2026-12-05",
+      "phase_id": 3,
+      "phase_code": "CONTRACCION",
+      "probabilities": {
+        "1": 0.1467279892660782,
+        "2": 0.2958230657899997,
+        "3": 0.382764837650666,
+        "4": 0.17468410729325623
+      },
+      "growth": -0.06765073843036495,
+      "stress": 0.24082839480694074
     }
   ],
   "leader_timeline": [
@@ -3079,6 +3092,12 @@
       "date": "2026-12-04",
       "leader": "XLP",
       "leader_score": 91.87,
+      "runner_up": "XLV"
+    },
+    {
+      "date": "2026-12-05",
+      "leader": "XLP",
+      "leader_score": 93.53,
       "runner_up": "XLV"
     }
   ],
@@ -4054,14 +4073,15 @@
       "sentiment": -0.171,
       "label": "Neutral",
       "divergence": null
+    },
+    {
+      "date": "2026-12-05",
+      "sentiment": -0.521,
+      "label": "Risk-Off",
+      "divergence": "macro_better"
     }
   ],
   "events": [
-    {
-      "date": "2026-07-29",
-      "type": "leader_change",
-      "message": "Nuevo lider sectorial: XLE -> XLV"
-    },
     {
       "date": "2026-07-30",
       "type": "leader_change",
@@ -4206,15 +4226,16 @@
       "date": "2026-12-04",
       "type": "leader_change",
       "message": "Nuevo lider sectorial: XLV -> XLP"
+    },
+    {
+      "date": "2026-12-05",
+      "type": "divergence",
+      "message": "Divergencia macro/mercado detectada (macro_better)"
     }
   ],
   "_alerts": {
     "phase_change": null,
-    "leader_change": {
-      "from": "XLV",
-      "to": "XLP",
-      "previous_date": "2026-12-03"
-    },
-    "divergence": null
+    "leader_change": null,
+    "divergence": "macro_better"
   }
 }
