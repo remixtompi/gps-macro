@@ -2288,6 +2288,19 @@
       },
       "growth": -0.06125178644702421,
       "stress": 0.15928314650584222
+    },
+    {
+      "date": "2026-12-24",
+      "phase_id": 3,
+      "phase_code": "CONTRACCION",
+      "probabilities": {
+        "1": 0.18469042792421383,
+        "2": 0.2660604071569553,
+        "3": 0.3294016962150327,
+        "4": 0.2198474687037982
+      },
+      "growth": -0.061466179873425376,
+      "stress": 0.12288905690105567
     }
   ],
   "leader_timeline": [
@@ -3346,6 +3359,12 @@
       "leader": "XLV",
       "leader_score": 83.32,
       "runner_up": "XLC"
+    },
+    {
+      "date": "2026-12-24",
+      "leader": "XLV",
+      "leader_score": 83.17,
+      "runner_up": "XLC"
     }
   ],
   "sentiment_timeline": [
@@ -4403,6 +4422,12 @@
       "date": "2026-12-23",
       "sentiment": -0.395,
       "label": "Risk-Off",
+      "divergence": null
+    },
+    {
+      "date": "2026-12-24",
+      "sentiment": -0.086,
+      "label": "Neutral",
       "divergence": null
     }
   ],
